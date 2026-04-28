@@ -1,4 +1,18 @@
-# Preservação e Integridade de Evidências Digitais: Uma Abordagem com Blockchain e Criptografia Pós-Quântica na Cadeia de Custódia
+# Abordagem Híbrida com Embeddings e Reranking Clássico-Quântico para Detecção de Linguagem de Risco em Chats Online
+## Objetivo
+Desenvolver e comparar diferentes pipelines de NPL para identificar e ranquear mensagens potencialmente associadas à linguagem de risco em conversas online.
+
+## Arquitetura / Metodologia proposta
+
+| Texto Bruto (Reddit) | Pré-processamento | Embeddings | Similaridade inicial | Seleção Top-K | Reranking | Classificação final |
+| -------------------- | ----------------- | ---------- | -------------------- | ------------- | --------- | ------------------- |
+
+## Database (treinamento)
+
+## Sugestões do Orientador
+* usar embeddings clássicos pronti
+
+## Sugestões de livros dado pelo Orientador
 Repositório respectivo ao FIP - PUC Minas, sobre criptografia pós-quântica.
 * https://link.springer.com/chapter/10.1007/978-3-031-88881-6_6
 * https://ieeexplore.ieee.org/document/10288193
