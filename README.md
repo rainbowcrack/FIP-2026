@@ -8,9 +8,15 @@ Desenvolver e comparar diferentes pipelines de NPL para identificar e ranquear m
 | -------------------- | ----------------- | ---------- | -------------------- | ------------- | --------- | ------------------- |
 
 ## Database (treinamento)
+[API REDDIT](https://www.reddit.com/dev/api)???
 
 ## Sugestões do Orientador
-* usar embeddings clássicos pronti
+* usar embeddings clássicos prontos, BERT leve ou Setence Transformers;
+* reduzir os embeddings para poucas dimensões (quibits limitados dependem dessa redução);
+* implementar talvez só a similaridade, a comparação top-k é um reranking simples.
+
+Similariedade clássica 9cosseno, produto escalar) e a similariedade quântica, mesmo sendo simulada (fidelity, quantum kernel, swap test)
+[Hugging Face](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)
 
 ## Sugestões de livros dado pelo Orientador
 Repositório respectivo ao FIP - PUC Minas, sobre criptografia pós-quântica.
