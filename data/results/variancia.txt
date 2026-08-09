@@ -1,0 +1,8 @@
+Variancia explicada por componente (cada um vira 1 qubit):
+  Qubit 1: 5.1%
+  Qubit 2: 3.2%
+  Qubit 3: 2.7%
+  Qubit 4: 2.1%
+
+Variancia explicada acumulada (4 qubits): 13.1%
+Variancia PERDIDA na compressao para o espaco quantico: 86.9%

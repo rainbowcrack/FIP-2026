@@ -1,0 +1,1 @@
+Matriz de kernel quantico (referencia x referencia): (800, 800)

@@ -1,0 +1,11 @@
+Fidelities (backend simulado com ruido, teste local): [0.1953125, 0.712890625]
+
+qiskit_runtime_service.backends:WARNING:2026-08-08 20:11:16,882: Loading instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-08-08 20:11:19,198: Using instance: open-instance, plan: open
+Backend selecionado: ibm_kingston (156 qubits)
+
+Par   Fidelity (hardware real)    Fidelity (statevector exato)  
+0     0.2031                      0.2570                        
+1     0.8438                      1.0000                        
+2     0.6074                      0.7457                        
+3     0.2891                      0.3318  

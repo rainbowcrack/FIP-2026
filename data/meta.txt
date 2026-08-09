@@ -1,0 +1,2 @@
+Ambiente pronto.
+Metas: treino=1000, bluesky=700, mastodon=700, lemmy=700, amostra_rapida=False

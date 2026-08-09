@@ -1,0 +1,11 @@
+[Mastodon] https://mastodon.social #cyberbullying: acumulado = 290
+[Mastodon] https://mastodon.social #onlineharassment: acumulado = 392
+[Mastodon] https://mastodon.social #hatespeech: acumulado = 703
+
+Total de posts reais do Mastodon (apos deduplicacao): 703 (meta: 700)
+text_brute	origem	termo_busca	autor	uri	criado_em	instancia
+0	Η Απειλή των «Nudify» Apps: Πώς να Προστατεύσουμε τους Εφήβους από το AI Cyberbullying Αυτό το Καλοκαίρι Λοιπόν, φίλ...	mastodon	cyberbullying	soniarompoti.com@soniarompoti.com	https://soniarompoti.com/2026/08/06/%ce%b7-%ce%b1%cf%80%ce%b5%ce%b9%ce%bb%ce%ae-%cf%84%cf%89%ce%bd-nudify-apps-%cf%8...	2026-08-06T05:55:32.000Z	https://mastodon.social
+1	Η Ωμή Πραγματικότητα: 4 Μ.Μ., 42°C και το Smartphone Πήρε Φωτιά Είναι 4 το μεσημέρι, έξω έχει 42 βαθμούς υπό σκιάν, ...	mastodon	cyberbullying	soniarompoti.com@soniarompoti.com	https://soniarompoti.com/2026/08/03/%ce%b7-%cf%89%ce%bc%ce%ae-%cf%80%cf%81%ce%b1%ce%b3%ce%bc%ce%b1%cf%84%ce%b9%ce%ba...	2026-08-03T08:42:07.000Z	https://mastodon.social
+2	🛡️ Bullying & Cyberbullying Awareness | School Presentation | Classes 6–12 – Help students recognize bullying, stand...	mastodon	cyberbullying	indiatutor	https://mastodon.social/@indiatutor/117030316570154813	2026-08-03T07:08:34.467Z	https://mastodon.social
+3	Bullying & Cyberbullying | School Resources Help students recognize, prevent and report bullying with practical clas...	mastodon	cyberbullying	indiatutor	https://mastodon.social/@indiatutor/117023556908367064	2026-08-02T02:29:30.213Z	https://mastodon.social
+4	Chanceleres apresentam a OCX, que abrange 40% da população mundial, como pilar da ordem multipolar https:// fed.brid...	mastodon	cyberbullying	brasildefato.com.br@web.brid.gy	https://fed.brid.gy/r/https://www.brasildefato.com.br/colunista/noticias-da-china/2026/08/01/chanceleres-apresentam-...	2026-08-01T20:04:37.000Z	https://mastodon.social

@@ -1,0 +1,5 @@
+Variancia explicada acumulada pelo PCA (4 componentes): 0.131
+Angulos: referencia=(800, 4), teste=(200, 4)
+Angulos bluesky  : (682, 4)
+Angulos mastodon : (703, 4)
+Angulos lemmy    : (748, 4)

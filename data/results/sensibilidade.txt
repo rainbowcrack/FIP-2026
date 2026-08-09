@@ -1,0 +1,7 @@
+Resumo do experimento de sensibilidade:
+n_qubits	variancia_explicada	acuracia_teste_jigsaw	concordancia_bluesky	concordancia_mastodon	concordancia_lemmy
+0	4	0.131	0.815	0.553	0.553	0.653
+1	6	0.167	0.820	0.547	0.593	0.593
+2	8	0.198	0.795	0.567	0.607	0.613
+3	10	0.226	0.760	0.547	0.660	0.567
+4	12	0.250	0.805	0.593	0.633	0.560

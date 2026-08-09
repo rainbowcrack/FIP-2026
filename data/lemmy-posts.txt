@@ -1,0 +1,12 @@
+[Lemmy] https://lemmy.world 'cyberbullying': acumulado = 105
+[Lemmy] https://lemmy.world 'online harassment': acumulado = 372
+[Lemmy] https://lemmy.world 'hate speech': acumulado = 652
+[Lemmy] https://lemmy.world 'self harm': acumulado = 748
+
+Total de posts reais do Lemmy (apos deduplicacao): 748 (meta: 700)
+text_brute	origem	termo_busca	autor	uri	criado_em	instancia
+0	Australia’s under-16 social media ban failing, study shows: What it means. \nAuthor: Sarah Shamim\\nPublished on: 03...	lemmy	cyberbullying	AINewsBot	https://hilariouschaos.com/post/12588458	2026-08-03T15:37:09.079317Z	https://lemmy.world
+1	EU finds TikTok violates its digital rule book by failing to protect privacy of minors. cross-posted from: https://...	lemmy	cyberbullying	tardigrade	https://scribe.disroot.org/post/10333181	2026-07-25T10:56:41.430619Z	https://lemmy.world
+2	EU finds TikTok violates its digital rule book by failing to protect privacy of minors. The European Commission on F...	lemmy	cyberbullying	tardigrade	https://scribe.disroot.org/post/10332956	2026-07-25T10:41:53.671284Z	https://lemmy.world
+3	And I heard cyberbullying wasn't effective. [Original Reddit post](https://www.reddit.com/r/ClaudeCode/comments/1uzk...	lemmy	cyberbullying	eifachposte	https://lemmy.durstig.online/post/47769	2026-07-18T06:33:25.575920Z	https://lemmy.world
+4	Feminist insights on the World Cup: football and gender oppression. ![](https://breakthroughnews.org/wp-content/uplo...	lemmy	cyberbullying	rss	https://news.abolish.capital/post/64582	2026-07-14T22:39:55.959972Z	https://lemmy.world

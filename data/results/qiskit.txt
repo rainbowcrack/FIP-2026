@@ -1,0 +1,5 @@
+Validacao: fidelity exata (statevector) vs fidelity estimada (swap test, medicoes reais)
+
+par (0,1) -> statevector: 0.2570 | swap test (2048 shots): 0.2451
+par (1,2) -> statevector: 0.4144 | swap test (2048 shots): 0.4131
+par (2,3) -> statevector: 0.7457 | swap test (2048 shots): 0.7266

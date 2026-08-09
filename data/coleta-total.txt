@@ -1,0 +1,4 @@
+bluesky  :  695 posts reais coletados (meta 700)
+mastodon :  703 posts reais coletados (meta 700)
+lemmy    :  748 posts reais coletados (meta 700)
+Combinado (dedup): 2146 posts

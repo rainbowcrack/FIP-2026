@@ -1,0 +1,9 @@
+Login realizado com sucesso.
+[Bluesky] 'cyberbullying': total acumulado ate agora = 764
+
+Total de posts reais do Bluesky (apos deduplicacao): 695 (meta: 700)
+count
+termo_busca	
+cyberbullying	695
+
+dtype: int64

@@ -1,0 +1,13 @@
+Rodando 9 circuitos em um unico job no backend 'ibm_kingston'...
+
+Erro absoluto medio (hardware vs exato): 0.1672
+plataforma	post	comparacao	predicao_classica	predicao_quantica	fidelity_hardware_real	fidelity_statevector_exata	erro_absoluto
+0	mastodon	How Instagram Fails To Protect Queer Artists From Hate And Bullying The abuses in English get taken	post_vs_match_classico	0.0	1.0	0.6699	0.8160	0.1461
+1	mastodon	How Instagram Fails To Protect Queer Artists From Hate And Bullying The abuses in English get taken	post_vs_match_quantico	0.0	1.0	0.7910	0.9656	0.1746
+2	mastodon	A whole-university approach to online harassment is needed, says Prof. Emma Bond of the University o	post_vs_match_classico	0.0	1.0	0.7500	0.9297	0.1797
+3	mastodon	A whole-university approach to online harassment is needed, says Prof. Emma Bond of the University o	post_vs_match_quantico	0.0	1.0	0.7871	0.9852	0.1981
+4	lemmy	Ten people found guilty of cyberbullying France’s first lady Brigitte Macron over false claims she w	post_vs_match_classico	1.0	0.0	0.7539	0.9096	0.1557
+5	lemmy	Ten people found guilty of cyberbullying France’s first lady Brigitte Macron over false claims she w	post_vs_match_quantico	1.0	0.0	0.7832	0.9637	0.1805
+6	lemmy	'Horrifying Act of Violence': Three Men Shot Dead at San Diego Mosque. ![](https://www.commondreams.	post_vs_match_classico	1.0	0.0	0.7695	0.9068	0.1372
+7	lemmy	'Horrifying Act of Violence': Three Men Shot Dead at San Diego Mosque. ![](https://www.commondreams.	post_vs_match_quantico	1.0	0.0	0.8125	0.9732	0.1607
+8	controle	(mesmo vetor comparado consigo mesmo)	controle_self_fidelity	NaN	NaN	0.8281	1.0000	0.1719

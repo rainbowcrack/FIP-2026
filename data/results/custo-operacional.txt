@@ -1,0 +1,5 @@
+Similaridade classica (cosseno), 800x800: 0.0075s
+Similaridade quantica simulada (statevector), 800x800: 2.1324s
+Razao quantico/classico: 285.8x mais lento (esperado - simulacao classica de circuito quantico, nao hardware real)
+
+Computational cost (initial similarity, classical vs quantum)s

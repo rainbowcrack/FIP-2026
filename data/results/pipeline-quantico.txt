@@ -1,0 +1,13 @@
+--- Avaliacao do pipeline QUANTICO (conjunto de teste, referencia = conjunto de treino) ---
+              precision    recall  f1-score   support
+
+  Seguro (0)       0.80      0.84      0.82       100
+   Risco (1)       0.83      0.79      0.81       100
+
+    accuracy                           0.81       200
+   macro avg       0.82      0.81      0.81       200
+weighted avg       0.82      0.81      0.81       200
+
+Matriz de confusao:
+[[84 16]
+ [21 79]]

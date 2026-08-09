@@ -1,0 +1,4 @@
+Database de treinamento apos limpeza: 1000
+bluesky   apos limpeza: 682
+mastodon  apos limpeza: 703
+lemmy     apos limpeza: 748

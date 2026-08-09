@@ -1,0 +1,3 @@
+[bluesky] classificados 682 posts em 180.7s | distribuicao: {0: 342, 1: 340}
+[mastodon] classificados 703 posts em 315.9s | distribuicao: {0: 352, 1: 351}
+[lemmy] classificados 748 posts em 630.9s | distribuicao: {0: 558, 1: 190}
