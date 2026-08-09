@@ -1,0 +1,46 @@
+# Toxic Language Detection - Dependencies.
+#
+# File format reference: https://pip.pypa.io/en/stable/reference/requirements-file-format/
+#
+# Install with:
+#
+# pip install -r requirements.txt
+
+
+# --- Data collection and processing ---
+
+# HTTP requests and web data collection
+requests>=2.31
+
+# HTML parsing
+beautifulsoup4>=4.12
+
+# Data manipulation and analysis
+pandas>=2.0
+
+
+# --- Natural Language Processing ---
+
+# Natural language processing and tokenization
+nltk>=3.8
+
+# Sentence embeddings and transformer models
+sentence-transformers>=2.7
+
+
+# --- Machine Learning ---
+
+# Machine learning algorithms and evaluation metrics
+scikit-learn>=1.4
+
+# Dataset loading and processing
+datasets>=2.18
+
+
+# --- Quantum Computing ---
+
+# Quantum computing framework
+qiskit>=1.0
+
+# Qiskit simulator backend
+qiskit-aer>=0.13
