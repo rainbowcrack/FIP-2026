@@ -1,21 +1,24 @@
-# Abordagem Híbrida com Embeddings e Reranking Clássico-Quântico para Detecção de Linguagem de Risco em Chats Online
+# Abordagem Híbrida com Embeddings e Reranking Clássico-Quântico para Detecção de Linguagem Tóxica em Chats Online
+
 ## Objetivo
 Desenvolver e comparar diferentes pipelines de NPL para identificar e ranquear mensagens potencialmente associadas à linguagem de risco em conversas online.
 
 ## Arquitetura / Metodologia proposta
 
-| Texto Bruto (Reddit) | Pré-processamento | Embeddings | Similaridade inicial | Seleção Top-K | Reranking | Classificação final |
+| Texto Bruto (BlueSky, Mastodon e Lemmy) | Pré-processamento | Embeddings | Similaridade inicial | Seleção Top-K | Reranking | Classificação final |
 | -------------------- | ----------------- | ---------- | -------------------- | ------------- | --------- | ------------------- |
 
 ## Database (treinamento)
-[API REDDIT](https://www.reddit.com/dev/api)???
+* BlueSky: rede social descentralizada, parecida com o X/Twitter, baseada no protocolo AT. 
+* Mastodon: rede social descentralizada, parecida com o X/Twitter, mas formada por servidores independentes.
+* Lemmy: plataforma descentraliada de fóruns e comunidades, parecida com o Reddit.
 
 ## Sugestões do Orientador
 * usar embeddings clássicos prontos, BERT leve ou Setence Transformers;
 * reduzir os embeddings para poucas dimensões (quibits limitados dependem dessa redução);
 * implementar talvez só a similaridade, a comparação top-k é um reranking simples.
 
-Similariedade clássica 9cosseno, produto escalar) e a similariedade quântica, mesmo sendo simulada (fidelity, quantum kernel, swap test)
+(Similariedade clássica, cosseno, produto escalar) e a similariedade quântica, mesmo sendo simulada (fidelity, quantum kernel, swap test)
 [Hugging Face](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)
 
 ## Sugestões de livros dado pelo Orientador
