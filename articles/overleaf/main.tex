@@ -1,159 +1,106 @@
+\documentclass{sbc2019}%
 
-\documentclass[12pt]{article}
+\usepackage{graphicx}
+\usepackage[utf8]{inputenc}
+\usepackage[misc,geometry]{ifsym} 
+\usepackage{fontspec}
+\usepackage{fontawesome}
+\usepackage{academicons}
+\usepackage{color}
+\usepackage{hyperref} 
+\usepackage{aas_macros}
+\usepackage[bottom]{footmisc}
+\usepackage{supertabular}
+\usepackage{afterpage}
+\usepackage{url}
+\usepackage{pifont}
+\usepackage{multicol}
+\usepackage{multirow}
 
-\usepackage{sbc-template}
+\setcitestyle{square}
 
-\usepackage{graphicx,url}
+\definecolor{orcidlogo}{rgb}{0.37,0.48,0.13}
+\definecolor{unilogo}{rgb}{0.16, 0.26, 0.58}
+\definecolor{maillogo}{rgb}{0.58, 0.16, 0.26}
+\definecolor{darkblue}{rgb}{0.0,0.0,0.0}
+\hypersetup{colorlinks,breaklinks,
+            linkcolor=darkblue,urlcolor=darkblue,
+            anchorcolor=darkblue,citecolor=darkblue}
+%\hypersetup{colorlinks,citecolor=blue,linkcolor=blue,urlcolor=blue}
 
-\usepackage{orcidlink}
+%%%%%%% IMPORTANT: We disable hyperlinks by default with this line, to avoid the error "\pdfendlink ended up in different nesting level" while writing.
+%\hypersetup{draft}
 
-%\usepackage[brazil]{babel}   
-\usepackage[utf8]{inputenc}  
+\jid{JBCS}
+\jtitle{Journal of Internet Services and Applications, 2026, 13:1, }
+\doi{10.5753/jisa.2026.XXXXXX}
+\copyrightstatement{This work is licensed under a Creative Commons Attribution 4.0 International License}
+\jyear{2026}
 
-     
-\sloppy
+\title[A Hybrid Classical-Quantum Approach with Semantic Embeddings for Toxic Language Detection in Online Social Platforms]{A Hybrid Classical-Quantum Approach with Semantic Embeddings for Toxic Language Detection in Online Social Platforms}
 
-\title{A Hybrid Approach with Embeddings and Classical-Quantum Reranking for Toxic Language Detection in Online Chats}
+\author[Chaves et al. 2026]{
+\affil{\textbf{Izabel Chaves}~\href{https://orcid.org/0009-0008-9198-3909}{\textcolor{orcidlogo}{\aiOrcid}}~\textcolor{blue}{\faEnvelopeO}~~[~\textbf{Pontifícia Universidade Católica de Minas Gerais}~|\href{mailto:iopchaves@pucminas.edu.br}{~\textbf{\textit{iopchaves@pucminas.edu.br}}}~]}
 
-\author{Izabel Oliveira da Paz Chaves\inst{1}\orcidlink{0009-0008-9198-3909} \and
-Matheus Alcântra\inst{1}\orcidlink{} }
+\affil{\textbf{Matheus Alcântra}~\href{https://orcid.org/0000-0002-7110-2026}{\textcolor{orcidlogo}{\aiOrcid}}~~[~\textbf{Pontifícia Universidade Católica de Minas Gerais}~|\href{mailto:clodis.boscarioli@unioeste}{~\textbf{\textit{xxx@pucminas.edu.br}}}~]}
 
 
-\address{
-Departamento de Ciência da Computação -- Instituto de Ciências Exatas e Informática\\
-Pontifícia Universidade Católica de Minas Gerais (PUC Minas)\\
-30.535-610 -- Belo Horizonte -- Brasil\\
-\email{iopchaves@sga.pucminas.br, x@pucminas.br}
 }
 
-\begin{document} 
+\begin{document}
 
+\begin{frontmatter}
 \maketitle
+\\
+\\
+30.535-610 -- Belo Horizonte -- Brasil\\
+\begin{mail}
+Institute of Computer Science, Exact Sciences and Informatics Institute, Pontifícia Universidade Católica de Minas Gerais (PUC Minas), Rua Dom José Gaspar, 500, Belo Horizonte, MG, 30535-610, Brazil.
+%Full list of authors' information is available at the end of the article.
+\end{mail}
+
+\begin{dates}
+\small{\textbf{Received:} DD Month YYYY~~~$\bullet$~~~\textbf{Accepted:} DD Month YYYY~~~$\bullet$~~~\textbf{Published:} DD Month YYYY}
+%Full list of authors' information is available at the end of the article.
+\end{dates}
+
 
 \begin{abstract}
-  This meta-paper describes the style to be used in articles and short papers
-  for SBC conferences. For papers in English, you should add just an abstract
-  while for the papers in Portuguese, we also ask for an abstract in
-  Portuguese (``resumo''). In both cases, abstracts should not have more than
-  10 lines and must be in the first page of the paper.
+\textbf{Abstract}
+\noindent Content moderation on social media platforms requires the rapid identification of risk-related language, such as harassment, hate speech, threats, and content inappropriate for children and adolescents, across large volumes of text. This work proposes and compares two Natural Language Processing pipelines: a classical pipeline based on semantic embeddings (\emph{Sentence-Transformers}), cosine similarity, and \emph{cross-encoder} reranking; and a hybrid classical-quantum pipeline, in which the initial candidate selection (\emph{Top-K}) is replaced by a simulated quantum similarity kernel, computed via \emph{fidelity} between states encoded using angle rotation (\emph{angle encoding}) in few-qubit circuits, implemented with Qiskit. Both pipelines share the same final classical reranking stage. A balanced sample of 1,000 examples from the \textit{Jigsaw Toxic Comment Classification Challenge} dataset was used, divided into stratified training and test sets, along with approximately 700 posts collected through the public APIs of Bluesky, Mastodon, and Lemmy for out-of-domain validation. On the test set, the pipelines achieved statistically equivalent performance (F1 = 0.80 for the classical pipeline and 0.81 for the quantum pipeline), while the real-world data showed agreement rates between 50\% and 62\%. The dimensionality reduction required for encoding the embeddings into four qubits retained only 13.1\% of the original embedding variance, indicating a limitation in the quantum kernel's representational capacity. A sensitivity experiment varying the number of qubits from 4 to 12 did not produce a consistent improvement in agreement, which remained between 0.55 and 0.66, suggesting that the limitation is more closely associated with the expressiveness of the angle-encoding scheme than with the number of available qubits. On real quantum hardware, an average reduction of approximately 17 percentage points in \emph{fidelity} relative to simulation was observed, although the relative ordering of similarities was preserved (r = 0.95). The results indicate that, under the evaluated conditions, the hybrid classical-quantum approach does not yet outperform the classical approach, and that future gains will likely depend on more expressive encoding schemes rather than simply increasing the number of qubits.
+
 \end{abstract}
-     
-\begin{resumo} 
-  Este meta-artigo descreve o estilo a ser usado na confecção de artigos e
-  resumos de artigos para publicação nos anais das conferências organizadas
-  pela SBC. É solicitada a escrita de resumo e abstract apenas para os artigos
-  escritos em português. Artigos em inglês deverão apresentar apenas abstract.
-  Nos dois casos, o autor deve tomar cuidado para que o resumo (e o abstract)
-  não ultrapassem 10 linhas cada, sendo que ambos devem estar na primeira
-  página do artigo.
-\end{resumo}
+
+\begin{keywords}
+Natural Language Processing, Content Moderation, Toxic Language Detection, Semantic Embeddings, Quantum Machine Learning
+\end{keywords}
+
+%\begin{license}
+%Published under the Creative Commons Attribution 4.0 International Public License (CC BY 4.0)
+%\end{license}
+
+\end{frontmatter}
 
 
-\section{General Information}
+\section{Introduction}
+\label{sec:intro}
+The expansion of communication platforms and social media on the Internet has profoundly changed the way individuals produce, share, and access large volumes of information in real time. Although these environments foster social interaction and participation, they can also facilitate the spread of offensive language, harassment, hate speech, threats, and cyberbullying. The identification of such content is therefore an important challenge in Natural Language Processing (NLP), particularly given the volume, speed, and linguistic diversity present on these platforms.
 
-All full papers and posters (short papers) submitted to some SBC conference,
-including any supporting documents, should be written in English or in
-Portuguese. The format paper should be A4 with single column, 3.5 cm for upper
-margin, 2.5 cm for bottom margin and 3.0 cm for lateral margins, without
-headers or footers. The main font must be Times, 12 point nominal size, with 6
-points of space before each paragraph. Page numbers must be suppressed.
+Large-scale content moderation presents challenges that make the exclusive use of manual procedures impractical, as methods based solely on the identification of predefined words or expressions may have limitations in recognizing semantically similar manifestations that employ different vocabulary or linguistic structures. In this context, models based on \emph{Sentence-BERT} (SBERT) provide a relevant alternative for the semantic representation of sentences. Reimers and Gurevych~\cite{reimers2019sentencebert} proposed an architecture based on Siamese networks and triplet networks capable of generating sentence \emph{embeddings} that can be efficiently compared using measures such as cosine similarity. This characteristic makes \emph{sentence embeddings} particularly suitable for tasks such as semantic search, example retrieval, and candidate selection, in which an input text must be compared against a set of reference examples.
 
-Full papers must respect the page limits defined by the conference.
-Conferences that publish just abstracts ask for \textbf{one}-page texts.
+The use of \emph{semantic embeddings} enables multi-stage retrieval pipelines, in which an efficient similarity measure selects candidates and a more expressive model performs \emph{reranking}, balancing computational efficiency and semantic discrimination. In this context, \emph{cross-encoders} jointly process text pairs, while quantum kernels emerge as an alternative for similarity measures by mapping classical data into quantum states and using their overlap as a similarity measure. Havlíček et al.~\cite{havlicek2019supervised} demonstrated this approach in supervised learning, establishing a foundation for the investigation of quantum machine learning methods.
 
-\section{First Page} \label{sec:firstpage}
+The application of quantum kernels to \emph{semantic embeddings} faces practical limitations, as these representations are high-dimensional while the available number of qubits remains limited, potentially requiring dimensionality reduction and an appropriate encoding scheme. This work investigates a hybrid pipeline for toxic language detection, in which cosine similarity is replaced by a quantum kernel based on the \emph{fidelity} between states generated through \emph{angle encoding}, while keeping the same classical \emph{cross-encoder} for \emph{reranking}. This enables the impact of quantum candidate selection to be evaluated in isolation.
 
-The first page must display the paper title, the name and address of the
-authors, the abstract in English and ``resumo'' in Portuguese (``resumos'' are
-required only for papers written in Portuguese). The title must be centered
-over the whole page, in 16 point boldface font and with 12 points of space
-before itself. Author names must be centered in 12 point font, bold, all of
-them disposed in the same line, separated by commas and with 12 points of
-space after the title. Addresses must be centered in 12 point font, also with
-12 points of space after the authors' names. E-mail addresses should be
-written using font Courier New, 10 point nominal size, with 6 points of space
-before and 6 points of space after.
+The evaluation combines an in-domain experiment using a balanced sample from the Jigsaw Toxic Comment Classification Challenge dataset with an out-of-domain evaluation based on posts collected from Bluesky, Mastodon, and Lemmy. In addition, sensitivity experiments investigate the effect of increasing the number of qubits, while execution on real quantum hardware assesses the influence of device noise on the computed similarities.
 
-The abstract and ``resumo'' (if is the case) must be in 12 point Times font,
-indented 0.8cm on both sides. The word \textbf{Abstract} and \textbf{Resumo},
-should be written in boldface and must precede the text.
+The main contributions of this work are: (i) the development and evaluation of a hybrid classical-quantum pipeline for semantic candidate selection in toxic language detection; (ii) a controlled comparison between classical cosine similarity and a quantum similarity kernel, while keeping the final \emph{reranking} stage unchanged; (iii) an out-of-domain evaluation across different social platforms; and (iv) an analysis of the effects of dimensionality reduction, the number of qubits, encoding expressivity, and quantum hardware noise on the resulting similarities.
 
-\section{3. Trabalhos Relacionados}
-O artigo de Costa et al. (2016) analisou um estudo em Portugal sobre a introdução do inglês, enquanto segunda língua, no 3º ano do Ensino Fundamental I, em paralelo à utilização da plataforma Scratch. O objetivo foi avaliar a satisfação dos estudantes, performance e a eficácia dessa abordagem, a partir do Quadro Europeu Comum de Referência para Línguas (CEFR).
-Dado outro momento, Sarasa-Cabezuelo (2019) destaca o Scratch como uma ferramenta pedagógica que não se restringe apenas ao estudos de línguas, mas também sobre o viés de suprir defasagens no ensino, seja cultural, gramatical ou auditiva. Já no trabalho Moreno-León e Robles (2015) é demonstrado que métodos de ensino com programação aumentam a motivação e o desempenho dos alunos em inglês. Veerasamy e Shillabeer (2014) destacam que o entendimento da sintaxe em inglês nas diferentes linguagens de programação é essencial para o ensino de Ciência da Computação.
-O estudo de Costa et al. também propõe uma didática baseada na Taxonomia de Bloom Revisada, estrutura de classificação de objetivos educacionais, permitindo uma análise mais profunda sobre a fluência em uma segunda língua.
-
-\section{4. Métodos}
-A metodologia utilizou a plataforma de programação Scratch enquanto aprendizado para a língua inglesa, qual alinhamento foi dado pela Taxonomia Revisada de Bloom, aproximando de conceitos que tangem a aprendizagem criativa. 
-
-Dividido em um projeto piloto, os grupos de estudantes participantes atuaram como experimentos controlados. A pesquisa conduzida sofreu revisões bibliográficas dos mais renomadas editoras da computação.
-
-Foram divididos em três grupos com strings de busca textual, baseados em operadores lógicos de união (AND) e  intersecção (OR), para melhor compreensão dos procedimentos metodológicos.
-
-\section{4.1 Perfil dos Estudantes}
-A seção descreve a implementação em uma escola privada em Feira de Santana, Bahia, entre fevereiro e novembro de 2018. O programa educacional combina Português e Inglês, permitindo que os alunos pratiquem conceitos de Educação Financeira, Matemática e Programação em inglês durante o contraturno. Os estudantes do 2º e 5º anos, com idades entre 7 e 10 anos, participaram obrigatoriamente, organizados em turmas de aproximadamente 25 alunos, com aulas de 50 minutos.
-A principal ferramenta utilizada foi o Scratch 2.0 offline. No 2º ano, 40,8% dos alunos eram do sexo masculino e 59,2% do sexo feminino; no 5º ano, 55,7% eram do sexo masculino e 44,3% do sexo feminino. Em um projeto piloto realizado em 2022, o Scratch online foi adotado, permitindo melhor compartilhamento de projetos. Este grupo consistia em 4 turmas de cerca de 13 alunos cada, com 42% de meninos e 58% de meninas no 4º ano.
+\section{Related Work}
 
 
-\section{Figures and Captions}\label{sec:figs}
 
-
-Figure and table captions should be centered if less than one line
-(Figure~\ref{fig:exampleFig1}), otherwise justified and indented by 0.8cm on
-both margins, as shown in Figure~\ref{fig:exampleFig2}. The caption font must
-be Helvetica, 10 point, boldface, with 6 points of space before and after each
-caption.
-
-\begin{figure}[ht]
-\centering
-\includegraphics[width=.5\textwidth]{fig1.jpg}
-\caption{A typical figure}
-\label{fig:exampleFig1}
-\end{figure}
-
-\begin{figure}[ht]
-\centering
-\includegraphics[width=.3\textwidth]{fig2.jpg}
-\caption{This figure is an example of a figure caption taking more than one
-  line and justified considering margins mentioned in Section~\ref{sec:figs}.}
-\label{fig:exampleFig2}
-\end{figure}
-
-In tables, try to avoid the use of colored or shaded backgrounds, and avoid
-thick, doubled, or unnecessary framing lines. When reporting empirical data,
-do not use more decimal digits than warranted by their precision and
-reproducibility. Table caption must be placed before the table (see Table 1)
-and the font used must also be Helvetica, 10 point, boldface, with 6 points of
-space before and after each caption.
-
-\begin{table}[ht]
-\centering
-\caption{Variables to be considered on the evaluation of interaction
-  techniques}
-\label{tab:exTable1}
-\includegraphics[width=.7\textwidth]{table.jpg}
-\end{table}
-
-\section{Images}
-
-All images and illustrations should be in black-and-white, or gray tones,
-excepting for the papers that will be electronically available (on CD-ROMs,
-internet, etc.). The image resolution on paper should be about 600 dpi for
-black-and-white images, and 150-300 dpi for grayscale images.  Do not include
-images with excessive resolution, as they may take hours to print, without any
-visible difference in the result. 
-
-\section{References}
-
-Bibliographic references must be unambiguous and uniform.  We recommend giving
-the author names references in brackets, e.g. \cite{knuth:84},
-\cite{boulic:91}, and \cite{smith:99}.
-
-The references must be listed using 12 point font size, with 6 points of space
-before each reference. The first line of each reference should not be
-indented, while the subsequent should be indented by 0.5 cm.
-
-\bibliographystyle{sbc}
-\bibliography{sbc-template}
+\bibliographystyle{apalike-sol}
+\bibliography{refs}
 
 \end{document}

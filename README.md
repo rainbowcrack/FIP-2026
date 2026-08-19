@@ -13,6 +13,17 @@ Desenvolver e comparar diferentes pipelines de NPL para identificar e ranquear m
 * Mastodon: rede social descentralizada, parecida com o X/Twitter, mas formada por servidores independentes.
 * Lemmy: plataforma descentraliada de fóruns e comunidades, parecida com o Reddit.
 
+> Foram utilizados 700 exemplos de posts potencialmente nocivos de cada plataforma e 1.000 exemplos do dataset Jigsaw Toxic Comment Classification (baixados do Hugging Face), para atuar como dados rotulados e poder usados como métricas como matriz de confusão, f1-score...
+
+## Resultados
+No README.md na pasta `src` e no artigo em desenvolvimento.
+
+## Estrutura de pastas
+* **src**: códigos python e Notebook Python com as simulações/pipelines do experimento;
+* **img**: imagens gerais usadas nos README.md;
+* **data**: resultados da pesquisa, desde configuração na raiz da pasta, até resultados e comparações em /results e /results/real em máquina quântica IBM.
+* **articles**: desenvolvimento do artigo e código fonte do overleaf, onde contém o `main.tex` e o .pdf atualizado de forma contínua. 
+
 ## Sugestões do Orientador
 * usar embeddings clássicos prontos, BERT leve ou Setence Transformers;
 * reduzir os embeddings para poucas dimensões (quibits limitados dependem dessa redução);
