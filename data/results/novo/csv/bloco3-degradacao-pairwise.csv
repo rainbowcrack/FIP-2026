@@ -1,0 +1,7 @@
+comparacao,spearman,pearson,mae_normalizado,rmse_normalizado,neighbor_preservation_at_k,ndcg_at_k
+R0_sbert_vs_R1_pca,0.5676,0.5178,0.1716,0.2151,0.625,0.8004
+R0_sbert_vs_R2_quantico_ideal,0.2591,0.2295,0.2544,0.3113,0.5,0.6988
+R0_sbert_vs_R3_quantico_ruidoso,0.1898,0.1791,0.245,0.2991,0.5125,0.6944
+R0_sbert_vs_R1_pca,0.5676,0.5178,0.1716,0.2151,0.625,0.8004
+R1_pca_vs_R2_quantico_ideal,0.6971,0.7426,0.1469,0.1829,0.7,0.8904
+R2_quantico_ideal_vs_R3_quantico_ruidoso,0.8993,0.9233,0.0692,0.0876,0.85,0.9641

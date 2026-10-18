@@ -1,0 +1,4 @@
+encoding,n_qubits,spearman_vs_cosseno_original,pearson_vs_cosseno_original,overlap_topk,recall_at_k,mrr,ndcg_at_k,f1,profundidade_circuito,portas_1q,portas_2q,tempo_execucao_s,shots
+angle,8,0.3549,0.3615,0.128,0.789,0.8752,0.7879,0.7876,1,8,0,2.9256,
+amplitude,3,0.0084,0.1104,0.138,0.652,0.7781,0.6492,0.7282,14,14,4,5.0428,
+feature_map_zz,8,0.2016,0.2113,0.072,0.675,0.8138,0.6774,0.7,41,44,56,9.698,
