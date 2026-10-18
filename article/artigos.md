@@ -1,5 +1,5 @@
 # Artigo
-Segue o modelo do **JISA** (revista SBC) em inglês, até o momento só escrito Abstract, Introduction e Related Works. 
+
 
 Disponível o código em LaTeX em `main.tex` dentro de /overleaf.
 
