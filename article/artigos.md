@@ -1,5 +1,5 @@
 # Artigo
-
+* O Artigo **artigo-antigo-mudar** será modificado com os novos testes dos 4 blocos. Até o momento, só 3 foram executados. Será gerado novos gráficos e mudar objetivos, trabalhos futuros, metodologia... quase tudo tirando a introdução e trabalhos relacionados.
 
 Disponível o código em LaTeX em `main.tex` dentro de /overleaf.
 
