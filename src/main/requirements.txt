@@ -1,0 +1,11 @@
+requests
+beautifulsoup4
+pandas
+numpy
+scipy
+nltk
+datasets
+sentence-transformers
+scikit-learn
+qiskit
+qiskit-aer
